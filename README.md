@@ -6,15 +6,17 @@
 ## 🖖 About me
 
 [![Site URL](https://img.shields.io/badge/visit-site-blue?style=flat&logo=chatwoot&logoColor=white)](https://delucca.dev)
-[![Blog URL](https://img.shields.io/badge/visit-blog-blue?style=flat&logo=blogger&logoColor=white)](https://delucca.dev/blog)
+[![Blog URL](https://img.shields.io/badge/visit-blog-blue?style=flat&logo=blogger&logoColor=white)](https://delucca.dev/posts)
 [![LinkedIn URL](https://img.shields.io/badge/follow-me-blue?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/danieldelucca)
 [![X (formerly Twitter) URL](https://img.shields.io/badge/follow-me-blue?style=flat&logo=x&logoColor=white)](https://x.com/deluccadev)
 
-I'm Daniel De Lucca, a **Staff Software Engineer at [@DoorDash](https://github.com/doordash)** with 15+ years building products that connect millions of users globally.
+I'm Daniel De Lucca, a **Software Engineer at [@Uber](https://github.com/uber)** with 15+ years building products that connect millions of users globally.
 
-My journey in tech has been diverse - from co-founding startups (4 companies) to leading engineering teams at Brazilian unicorns like [@quintoandar](https://github.com/quintoandar) and [@banconeon](https://github.com/neon), and consulting for Silicon Valley startups like [@clickup](https://github.com/clickup) and [@gitlab](https://github.com/gitlab).
+My journey in tech has been diverse - from co-founding startups (3 companies) to working at Brazilian unicorns like [@quintoandar](https://github.com/quintoandar) and [@banconeon](https://github.com/neon), and consulting for Silicon Valley startups like [@clickup](https://github.com/clickup) and [@gitlab](https://github.com/gitlab).
 
-Currently at DoorDash, I'm leading critical Trust & Safety initiatives, architecting distributed systems that ensure platform integrity for millions of Dashers worldwide. I'm also helping establish and scale DoorDash's Brazil engineering office as one of the founding engineers.
+Currently at Uber, I'm a Senior Software Engineer and the technical lead of the team that brings Uber into other apps around the world, including iFood and WeChat. I work mostly in Go and TypeScript on rider growth: bringing new users to Uber and getting them to their first trip.
+
+Before that, I was a Staff Software Engineer at [@DoorDash](https://github.com/doordash), where I led Trust & Safety initiatives and architected distributed systems that protected platform integrity for millions of Dashers. I also helped establish and scale DoorDash's Brazil engineering office as one of the founding engineers.
 
 ## 🚀 Open Source Contributions
 
@@ -23,11 +25,12 @@ I'm deeply committed to giving back to the developer community:
 - **[@nestjs](https://github.com/nestjs)** - Core contributor, implementing microservices features used by 1M+ developers
 - **[@kubeless](https://github.com/vmware-archive/kubeless)** - Top 5 contributor, pioneered serverless adoption in Brazil
 - **[@Chia-Network](https://github.com/Chia-Network)** - Optimizing distributed systems at petabyte scale
-- **Author** - ["High Performance Computing in Clouds"](https://link.springer.com/book/10.1007/978-3-031-29769-4) (Springer, 2023)
+- **Co-author** - ["High Performance Computing in Clouds"](https://link.springer.com/book/10.1007/978-3-031-29769-4) (Springer, 2023)
 
 ## 🛠️ Tech Stack
 
 <span display="inline">
+  <img alt="Go" src="https://img.shields.io/badge/go-%2300ADD8.svg?&style=for-the-badge&logo=go&logoColor=white"/>
   <img alt="Kotlin" src="https://img.shields.io/badge/kotlin-%237F52FF.svg?&style=for-the-badge&logo=kotlin&logoColor=white"/>
   <img alt="Python" src="https://img.shields.io/badge/python%20-%233776AB.svg?&style=for-the-badge&logo=python&logoColor=white"/>
   <img alt="TypeScript" src="https://img.shields.io/badge/typescript%20-%23007ACC.svg?&style=for-the-badge&logo=typescript&logoColor=white"/>
@@ -44,8 +47,8 @@ I'm deeply committed to giving back to the developer community:
 
 - **Distributed Systems**: Building infrastructure that handles millions of requests per minute
 - **Machine Learning**: Implementing NLP and ML solutions for real-world problems
-- **Technical Leadership**: Growing teams from 1 to 20+ engineers while maintaining hands-on contribution
-- **Open Source**: Contributing to tools used by millions of developers worldwide'
+- **Technical Leadership**: Growing teams from 1 to 20 engineers while maintaining hands-on contribution
+- **Open Source**: Contributing to tools used by millions of developers worldwide
 
 ## 📫 Let's Connect
 
