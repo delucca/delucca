@@ -18,6 +18,8 @@ Currently at Uber, I'm a Senior Software Engineer and the technical lead of the 
 
 Before that, I was a Staff Software Engineer at [@DoorDash](https://github.com/doordash), where I led Trust & Safety initiatives and architected distributed systems that protected platform integrity for millions of Dashers. I also helped establish and scale DoorDash's Brazil engineering office as one of the founding engineers.
 
+I also write coding tasks and grading rubrics for [FrontierCode](https://cognition.com/blog/frontier-code-2.0), Cognition's benchmark that measures whether AI-written code is good enough to merge.
+
 ## 🚀 Open Source Contributions
 
 I'm deeply committed to giving back to the developer community:
